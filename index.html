@@ -52,6 +52,25 @@ section{display:block;padding:28px 0}h2{margin-bottom:18px;color:#205ac3}h2 smal
 }
 @media(max-width:420px){nav,button{font-size:13px}nav{gap:10px}[lang=en] h1 small{display:none}.links{gap:6px 14px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:761px){
+#awards{grid-template-columns:32% 1fr}
+.feature{grid-template-columns:28% 1fr;grid-template-rows:auto 1fr;column-gap:4%}
+.feature article{grid-column:2;grid-row:1/3;min-width:0}
+.figure{margin-top:24px}
+}
+.figure{display:block;align-self:start}
+.figure img{display:block;width:100%;height:auto}
+#projects img{width:136px;margin:auto}
+.authors{font-size:15px;line-height:1.7;margin:10px 0;color:#55637a}
+.authors strong{color:#172644;text-decoration:underline;text-underline-offset:3px}
+.resources{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-size:15px}
+.prize{display:flex;align-items:flex-start;gap:10px;background:#fffaef;color:#825306;border-left:3px solid #d3a54c;margin:16px 0;padding:10px 14px;font-size:15px;line-height:1.6}
+.prize svg{flex:none;width:19px;margin-top:2px}
+.subtitle{text-wrap:balance;font-weight:500;line-height:1.5;margin-top:5px;color:#34465f}
+@media(max-width:760px){
+.figure{max-width:340px;margin:0 auto 20px}
+#projects img{width:95px}
+}
 </style>
 </head>
 <body id="top">
@@ -65,30 +84,41 @@ section{display:block;padding:28px 0}h2{margin-bottom:18px;color:#205ac3}h2 smal
 <h1><span data-zh="周义轩">Yixuan Zhou</span><small data-zh="Yixuan Zhou">周义轩</small></h1>
 <div class="school" data-zh="上海交通大学 · 人工智能专业">Artificial Intelligence · Shanghai Jiao Tong University</div>
 <p data-zh="你好，我是周义轩！我是上海交通大学人工智能专业 2025 级本科生。我想了解人工智能系统如何从反馈中学习、如何彼此沟通，以及怎样与人协作。">Hi, I’m Yixuan! I’m an undergraduate studying artificial intelligence at Shanghai Jiao Tong University, where I started in 2025. I’m curious about how AI systems learn from feedback, communicate with one another, and work alongside people.</p>
-<p class="interests"><strong data-zh="研究兴趣">Research interests</strong><span data-zh="多智能体系统、机器学习、自然语言处理与人机交互。">Multi-agent systems, machine learning, natural language processing, and human–computer interaction.</span></p>
+<p class="interests"><strong data-zh="研究兴趣">Research interests</strong><span data-zh="多智能体系统、强化学习后训练、自然语言处理与人机交互。">Multi-agent systems, RL post-training, natural language processing, and human–computer interaction.</span></p>
 <div class="links">
 <a href="mailto:zhouyixuan@sjtu.edu.cn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M3 6l9 7 9-7"/></svg>zhouyixuan@sjtu.edu.cn</a>
 <a href="https://github.com/yixuanzhou823-droid"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.9 2.7 1.4 3.4 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a12 12 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.7-2.8 5.7-5.5 6 .5.4.8 1.2.8 2.3v3.1c0 .3.2.7.8.6A12 12 0 0 0 12 0"/></svg>GitHub ↗</a>
 </div></div>
 <img class="portrait" src="outdoors.webp" alt="Yixuan Zhou">
 </div>
-<section id="research">
+<section class="feature" id="research">
 <h2><span data-zh="科研与论文">Research</span><small data-zh="Research"></small></h2>
+<a class="figure" href="agentic-university.png"><img src="agentic-university.png" alt="Agentic University · Figure 1"></a>
 <article><h3>Agentic University: Collaborative Agents for Personalized Learning</h3>
-<div class="meta" data-zh="2026 年 10 月 · 共同作者 · arXiv 预印本">October 2026 · Co-author · arXiv preprint</div>
+<div class="authors">Jingru Fan, Tianle Zhou, Yunjie Zhou, Zihao He, <strong>Yixuan Zhou</strong>, Kezhao Wu, Xinyu Zheng, Xiyuan Wang, Yuheng Wang, Zhi Li, Songhua Liu, Weinan E, Chen Qian</div>
+<div class="meta" data-zh="arXiv 预印本 · 2026 年 10 月">arXiv preprint · October 2026</div>
 <p data-zh="在这项研究中，我们探索学习者如何与分工不同的智能体合作，把个人目标转化为学习活动，通过分层评估了解进度，再根据反馈调整后续计划。">We study how learners and specialized agents can turn individual goals into learning activities, assess progress at multiple levels, and revise the plan as feedback comes in.</p>
-<a class="more" href="https://arxiv.org/abs/2610.40492" data-zh="查看论文 ↗">Read on arXiv ↗</a></article>
+<div class="resources">
+<a href="https://arxiv.org/abs/2610.40492">arXiv ↗</a>
+<a href="https://arxiv.org/pdf/2610.40492">PDF ↗</a>
+<a href="https://github.com/AgenticOrgLab/AgenticUniversity" data-zh="代码 ↗">Code ↗</a>
+<a href="https://agenticorglab.github.io/AgenticUniversity/" data-zh="项目主页 ↗">Project page ↗</a>
+</div></article>
 </section>
-<section id="projects">
+<section class="feature" id="projects">
 <h2><span data-zh="项目经历">Projects</span><small data-zh="Projects"></small></h2>
+<a class="figure" href="relay.png"><img src="relay.png" alt="RELAY"></a>
 <article><h3>RELAY</h3>
-<div class="meta" data-zh="异构多智能体架构">Heterogeneous multi-agent systems</div>
-<p data-zh="RELAY 关注长程任务中的动态协作，探索能力不同的智能体如何随任务进展调整分工，共同操控多种形态的设备。">RELAY explores how agents with different capabilities can adapt their coordination over long tasks and operate different types of devices together.</p></article>
+<p class="subtitle" data-zh="面向长程动态协同与多形态设备操控的异构多智能体架构">A Heterogeneous Multi-Agent Architecture for Long-Horizon Collaboration and Cross-Device Control</p>
+<div class="authors"><span data-zh="陈佳宜、郑奕扬、鲍卓翰、赵泽睿、">Jiayi Chen, Yiyang Zheng, Zhuohan Bao, Zerui Zhao, </span><strong data-zh="周义轩">Yixuan Zhou</strong><span data-zh="、徐可、骆渝骅、汪宇恒、武霖、姚澍">, Ke Xu, Yuhua Luo, Yuheng Wang, Lin Wu, Shu Yao</span></div>
+<div class="meta" data-zh="上海交通大学 · 指导老师 钱忱">Shanghai Jiao Tong University · Advised by Prof. Chen Qian</div>
+<div class="prize"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M6 3H18V9A6 6 0 0 1 6 9ZM6 5H2Q2 12 7 12M18 5H22Q22 12 17 12M12 15V19M7 21H17L15 19H9Z"/></svg><span data-zh="2026 年度中国青年科技创新“揭榜挂帅”擂台赛 · 擂主">National Champion Award (擂主), 2026 China Youth Science and Technology Innovation Competition (“揭榜挂帅”)</span></div>
+<p data-zh="RELAY 关注长程任务中的动态协作，探索能力不同的智能体如何随任务进展调整分工，共同操控多种形态的设备。">RELAY explores how agents with different capabilities can adapt their coordination over long tasks and operate different types of devices together.</p><div class="resources"><a href="https://mp.weixin.qq.com/s/Qh8la0kfyDI1fChji0tcag" data-zh="新闻报道 ↗">News ↗</a></div></article>
 </section>
 <section id="awards">
 <h2><span data-zh="荣誉奖项">Awards</span><small data-zh="Awards"></small></h2>
 <div>
-<div class="row"><time>2026</time><div><strong data-zh="中国青年科技创新“揭榜挂帅”擂台赛">China Youth Science and Technology Innovation Challenge</strong><p data-zh="擂主">Challenge winner</p></div></div>
+<div class="row"><time>2026</time><div><strong data-zh="中国青年科技创新“揭榜挂帅”擂台赛">China Youth Science and Technology Innovation Competition (“揭榜挂帅”)</strong><p data-zh="擂主">National Champion Award (擂主)</p></div></div>
 <div class="row"><time>2026</time><div><strong data-zh="高教社杯全国大学生数学建模竞赛">China Undergraduate Mathematical Contest in Modeling</strong><p><span data-zh="全国二等奖">National Second Prize</span></p></div></div>
 </div></section>
 </main>
