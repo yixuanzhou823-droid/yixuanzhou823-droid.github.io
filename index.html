@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>周义轩 · Yixuan Zhou</title>
-<meta name="description" content="周义轩，上海交通大学人工智能专业本科生。研究兴趣包括多智能体协作、个性化学习和跨设备操控。">
+<title>Yixuan Zhou · 周义轩</title>
+<meta name="description" content="Yixuan Zhou, undergraduate in Artificial Intelligence at Shanghai Jiao Tong University. Research, projects and awards.">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
@@ -19,7 +19,7 @@ header{height:82px;border-bottom:1px solid #e5e9ef}
 nav,button,footer{font-size:14px}
 nav a{color:#364359}
 button{font-family:inherit;background:white;border:0;border-left:1px solid #d7dee9;padding:0 0 0 22px;cursor:pointer}
-.intro{display:grid;grid-template-columns:60% 40%;align-items:center;padding:68px 0}
+.intro{display:grid;grid-template-columns:60% 40%;align-items:center;padding:48px 0}
 h1,h2,h3,p{margin:0}
 h1{font-size:46px;line-height:1.3;letter-spacing:2px}
 h1 small{font:normal 30px Georgia;color:#657186;letter-spacing:0;margin-left:15px;white-space:nowrap}
@@ -28,7 +28,9 @@ p{color:#47556b}
 .links{margin-top:20px;flex-wrap:wrap;gap:8px 24px;font-size:15px}
 .links a{display:flex;gap:8px;align-items:center}
 .links svg{width:18px;height:18px}
-#mesh{width:100%;overflow:visible}
+.interests{margin-top:14px}
+.interests strong{display:block;color:#182237}
+.portrait{width:76%;max-width:262px;aspect-ratio:4/5;object-fit:cover;justify-self:end;border-radius:10px}
 section{display:grid;grid-template-columns:23% 1fr;padding:38px 0 42px;border-top:1px solid #dfe5ed}
 h2{font-size:19px;line-height:1.5}
 h2 small{display:block;color:#687891;font:normal 16px Georgia;margin-top:6px}
@@ -43,8 +45,8 @@ footer{border-top:1px solid #dfe5ed;padding:24px 0 34px}
 [lang=en] h1{font:bold 46px Georgia;letter-spacing:-1px}
 @media(max-width:760px){
 header{height:68px;gap:6px}nav{gap:14px}button{padding-left:12px}
-.intro{display:block;padding:46px 0;position:relative}
-#mesh{display:none}h1,[lang=en] h1{font-size:34px}h1 small{font-size:22px;margin-left:8px}
+.intro{display:flex;flex-direction:column-reverse;align-items:start;gap:22px;padding:30px 0}
+.portrait{width:126px;aspect-ratio:1;object-position:center 25%}h1,[lang=en] h1{font-size:34px}h1 small{font-size:22px;margin-left:8px}
 section{display:block;padding:28px 0}h2{margin-bottom:18px;color:#205ac3}h2 small{display:inline;margin-left:10px}
 .row{gap:14px}.school{font-size:15px}h3{font-size:19px}
 }
@@ -55,67 +57,50 @@ section{display:block;padding:28px 0}h2{margin-bottom:18px;color:#205ac3}h2 smal
 <body id="top">
 <header>
 <a class="logo" href="#top" aria-label="Yixuan Zhou">YZ<span>.</span></a>
-<nav><a href="#research" data-en="Research">科研</a><a href="#projects" data-en="Projects">项目</a><a href="#awards" data-en="Awards">荣誉</a><button id="language" data-en="中文">English</button></nav>
+<nav><a href="#research" data-zh="科研">Research</a><a href="#projects" data-zh="项目">Projects</a><a href="#awards" data-zh="荣誉">Awards</a><button id="language" data-zh="English">中文</button></nav>
 </header>
 <main>
 <div class="intro">
 <div>
-<h1><span data-en="Yixuan Zhou">周义轩</span><small data-en="周义轩">Yixuan Zhou</small></h1>
-<div class="school" data-en="Artificial Intelligence · Shanghai Jiao Tong University">上海交通大学 · 人工智能专业 · 2025 级本科生</div>
-<p data-en="I joined Shanghai Jiao Tong University as an undergraduate in 2025. I study how AI agents work together to adapt learning plans to individual students and coordinate tasks across devices.">我关注多个智能体如何协作，尤其是它们如何根据学习反馈调整个人学习计划，以及如何协同操控不同类型的设备。</p>
+<h1><span data-zh="周义轩">Yixuan Zhou</span><small data-zh="Yixuan Zhou">周义轩</small></h1>
+<div class="school" data-zh="上海交通大学 · 人工智能专业">Artificial Intelligence · Shanghai Jiao Tong University</div>
+<p data-zh="你好，我是周义轩！我是上海交通大学人工智能专业 2025 级本科生。我想了解人工智能系统如何从反馈中学习、如何彼此沟通，以及怎样与人协作。">Hi, I’m Yixuan! I’m an undergraduate studying artificial intelligence at Shanghai Jiao Tong University, where I started in 2025. I’m curious about how AI systems learn from feedback, communicate with one another, and work alongside people.</p>
+<p class="interests"><strong data-zh="研究兴趣">Research interests</strong><span data-zh="多智能体系统、机器学习、自然语言处理与人机交互。">Multi-agent systems, machine learning, natural language processing, and human–computer interaction.</span></p>
 <div class="links">
 <a href="mailto:zhouyixuan@sjtu.edu.cn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M3 6l9 7 9-7"/></svg>zhouyixuan@sjtu.edu.cn</a>
 <a href="https://github.com/yixuanzhou823-droid"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.9 2.7 1.4 3.4 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a12 12 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.7-2.8 5.7-5.5 6 .5.4.8 1.2.8 2.3v3.1c0 .3.2.7.8.6A12 12 0 0 0 12 0"/></svg>GitHub ↗</a>
 </div></div>
-<svg id="mesh" viewBox="0 0 360 240" aria-hidden="true"></svg>
+<img class="portrait" src="portrait.webp" alt="Yixuan Zhou">
 </div>
 <section id="research">
-<h2><span data-en="Research">科研与论文</span><small data-en="">Research</small></h2>
+<h2><span data-zh="科研与论文">Research</span><small data-zh="Research"></small></h2>
 <article><h3>Agentic University: Collaborative Agents for Personalized Learning</h3>
-<div class="meta" data-en="October 2026 · Co-author · arXiv preprint">2026 年 10 月 · 共同作者 · arXiv 预印本</div>
-<p data-en="We study how learners and specialized agents can turn individual goals into learning activities, assess progress at multiple levels, and revise the plan as feedback comes in.">在这项研究中，我们探索学习者如何与分工不同的智能体合作，把个人目标转化为学习活动，通过分层评估了解进度，再根据反馈调整后续计划。</p>
-<a class="more" href="https://arxiv.org/abs/2610.40492" data-en="Read on arXiv ↗">查看论文 ↗</a></article>
+<div class="meta" data-zh="2026 年 10 月 · 共同作者 · arXiv 预印本">October 2026 · Co-author · arXiv preprint</div>
+<p data-zh="在这项研究中，我们探索学习者如何与分工不同的智能体合作，把个人目标转化为学习活动，通过分层评估了解进度，再根据反馈调整后续计划。">We study how learners and specialized agents can turn individual goals into learning activities, assess progress at multiple levels, and revise the plan as feedback comes in.</p>
+<a class="more" href="https://arxiv.org/abs/2610.40492" data-zh="查看论文 ↗">Read on arXiv ↗</a></article>
 </section>
 <section id="projects">
-<h2><span data-en="Projects">项目经历</span><small data-en="">Projects</small></h2>
+<h2><span data-zh="项目经历">Projects</span><small data-zh="Projects"></small></h2>
 <article><h3>RELAY</h3>
-<div class="meta" data-en="Heterogeneous multi-agent systems">异构多智能体架构</div>
-<p data-en="RELAY explores how agents with different capabilities can adapt their coordination over long tasks and operate different types of devices together.">RELAY 关注长程任务中的动态协作，探索能力不同的智能体如何随任务进展调整分工，共同操控多种形态的设备。</p></article>
+<div class="meta" data-zh="异构多智能体架构">Heterogeneous multi-agent systems</div>
+<p data-zh="RELAY 关注长程任务中的动态协作，探索能力不同的智能体如何随任务进展调整分工，共同操控多种形态的设备。">RELAY explores how agents with different capabilities can adapt their coordination over long tasks and operate different types of devices together.</p></article>
 </section>
 <section id="awards">
-<h2><span data-en="Awards">荣誉奖项</span><small data-en="">Awards</small></h2>
+<h2><span data-zh="荣誉奖项">Awards</span><small data-zh="Awards"></small></h2>
 <div>
-<div class="row"><time>2026</time><div><strong data-en="China Youth Science and Technology Innovation Challenge">中国青年科技创新“揭榜挂帅”擂台赛</strong><p data-en="Challenge winner">擂主</p></div></div>
-<div class="row"><time>2026</time><div><strong data-en="China Undergraduate Mathematical Contest in Modeling">高教社杯全国大学生数学建模竞赛</strong><p><span data-en="National Second Prize">全国二等奖</span> · <a href="https://www.mcm.edu.cn/html_cn/node/3b3c7dc0316351084af0db7ac29c8f0a.html" data-en="Contest website ↗">赛事链接 ↗</a></p></div></div>
+<div class="row"><time>2026</time><div><strong data-zh="中国青年科技创新“揭榜挂帅”擂台赛">China Youth Science and Technology Innovation Challenge</strong><p data-zh="擂主">Challenge winner</p></div></div>
+<div class="row"><time>2026</time><div><strong data-zh="高教社杯全国大学生数学建模竞赛">China Undergraduate Mathematical Contest in Modeling</strong><p><span data-zh="全国二等奖">National Second Prize</span></p></div></div>
 </div></section>
 </main>
-<footer>© 2026 Yixuan Zhou<a href="#top" data-en="Back to top ↑">回到顶部 ↑</a></footer>
+<footer>© 2026 Yixuan Zhou<a href="#top" data-zh="回到顶部 ↑">Back to top ↑</a></footer>
 <script>
-const labels=document.querySelectorAll('[data-en]')
-labels.forEach(el=>el.dataset.zh=el.textContent)
+const labels=document.querySelectorAll('[data-zh]')
+labels.forEach(el=>el.dataset.en=el.textContent)
 document.querySelector('#language').onclick=()=>{
   const en=document.documentElement.lang!=='en'
   document.documentElement.lang=en?'en':'zh-CN'
   labels.forEach(el=>el.textContent=el.dataset[en?'en':'zh'])
 }
-// Project a sampled surface onto an isometric grid.
-function point(i,j){
-  const x=i/32,y=j/32
-  const z=87*Math.exp(-11*((x-.58)**2+(y-.35)**2))-37*Math.exp(-15*((x-.27)**2+(y-.7)**2))
-  return [190+162*(x-y),54+78*(x+y)-z].map(v=>v.toFixed(1)).join(',')
-}
-let lines='',dots=''
-for(let i=0;i<=32;i++){
-  for(const flip of [false,true]){
-    const pts=Array.from({length:33},(_,j)=>flip?point(j,i):point(i,j))
-    lines+='<polyline points="'+pts.join(' ')+'"/>'
-  }
-  if(i%8===0)for(let j=0;j<=32;j+=8){
-    const [x,y]=point(i,j).split(',')
-    dots+='<circle cx="'+x+'" cy="'+y+'" r="2.3"/>'
-  }
-}
-document.querySelector('#mesh').innerHTML='<g fill="none" stroke="#477bd6" stroke-width=".65" opacity=".6">'+lines+'</g><g fill="#265fc1">'+dots+'</g>'
 </script>
 </body>
 </html>
